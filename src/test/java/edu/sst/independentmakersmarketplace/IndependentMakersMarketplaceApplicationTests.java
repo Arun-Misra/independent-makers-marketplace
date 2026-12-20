@@ -1,10 +1,10 @@
-package com.maker.market;
+package edu.sst.independentmakersmarketplace;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class MarketApplicationTests {
+class IndependentMakersMarketplaceApplicationTests {
 
 	@Test
 	void contextLoads() {
