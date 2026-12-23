@@ -6,25 +6,20 @@ Spring Boot REST API for a directory of sellers and a catalog of their products 
 
 You need Java 21 or newer and PostgreSQL.
 
-1. Create the database user and database (run in `psql` as an admin user, with your own password):
+1. Create the database user and database once (run in `psql` as an admin user):
 
    ```sql
-   CREATE USER makers WITH PASSWORD 'your-password';
+   CREATE USER makers WITH PASSWORD 'makers';
    CREATE DATABASE makers_marketplace OWNER makers;
    ```
 
-2. Set the password in the terminal you will start the app from:
-
-   ```bash
-   export DB_PASSWORD=your-password      # macOS / Linux / Git Bash
-   $env:DB_PASSWORD = "your-password"    # PowerShell
-   ```
-
-3. Start the app from this folder:
+2. Start the app from this folder:
 
    ```bash
    ./mvnw spring-boot:run
    ```
+
+To use a different database password, set the `DB_PASSWORD` environment variable before starting.
 
 The API runs at `http://localhost:8080`. Hibernate creates the tables on the first start and keeps the data on later starts. The connection settings are in `src/main/resources/application.properties`.
 
