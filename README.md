@@ -117,3 +117,6 @@ GET /api/listings/by-owner/1
 | Invalid input, missing record, duplicate email | 400, 404, 409 |
 | Listings for an existing and an unknown owner | 200, 404 |
 | Records after restarting the app on PostgreSQL | Same data returned |
+
+
+testing and readme is fully assisted by ai.
